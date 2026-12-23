@@ -59,6 +59,14 @@ Fluktuationskosten-Rechner: https://leadsimply.de/rechner/
 Schätzt die Jahreskosten der Fluktuation aus Mitarbeiterzahl, Fluktuationsquote und
 Durchschnittsgehalt — aufgeteilt in direkte (~70 % eines Jahresgehalts), indirekte
 (~25 %) und versteckte Kosten (~30 %).
+Leistungsträger-Rechner: https://leadsimply.de/rechner/leistungstraeger/
+Schätzt, was der Abgang einer einzelnen Person kostet: Suche, Ausfall während der
+Vakanz, Anlaufzeit des Nachfolgers, abzüglich eingespartem Gehalt. Alle Werte gibt
+der Nutzer selbst ein.
+Frühwarn-Check: https://leadsimply.de/fruehwarn-check/
+Selbsttest mit 12 Frühwarnsignalen in vier Bereichen (Beteiligung, Zeithorizont,
+Beziehung, Außenwelt). Ab drei Signalen bei derselben Person spricht der Check von
+einem Muster. Läuft im Browser, nichts wird gespeichert.
 
 ## Kostenloser Leitfaden
 12 Frühwarnsignale — woran man erkennt, dass ein Leistungsträger innerlich

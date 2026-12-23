@@ -493,6 +493,25 @@ iframe, embed, object{max-width:100%!important}
 }
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://leadsimply.de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://leadsimply.de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Fluktuationsquote richtig messen", "item": "https://leadsimply.de/blog/fluktuationsquote-richtig-messen/"}]}</script>
+<style>
+.mr{background:#fff;border:1px solid var(--line);border-radius:14px;margin:34px 0;overflow:hidden}
+.mr__h{background:var(--navy-d,#0d1a2e);padding:18px 24px}
+.mr__h b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;color:#fff;line-height:1.2}
+.mr__h span{font-size:13.5px;color:rgba(255,255,255,.55)}
+.mr__b{padding:22px 24px}
+.mr__in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mr__in label{display:block;font-size:13.5px;color:var(--muted);line-height:1.4}
+.mr__in input{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;color:var(--navy);padding:9px 12px;border:1px solid rgba(13,26,46,.2);border-radius:8px;background:#fff}
+.mr__in input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.mr__out{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.mr__out div{background:var(--off);border-radius:10px;padding:14px 16px;font-size:13.5px;color:var(--muted);line-height:1.45}
+.mr__out b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;color:var(--navy);line-height:1.1;margin-bottom:2px}
+.mr__out .mr__hl{background:var(--navy-d,#0d1a2e);color:rgba(255,255,255,.65)}
+.mr__out .mr__hl b{color:var(--amber)}
+.mr__note{font-size:13.5px;color:var(--muted);margin:14px 0 0;line-height:1.6}
+@media(max-width:640px){.mr__in{grid-template-columns:1fr}.mr__out{grid-template-columns:1fr}}
+</style>
+
 <script defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="UkRyqBFtR3zHZmfeXMXTgZvXDe5i5w6h"></script>
 </head>
 <body><header class="nav" id="nav">
@@ -561,6 +580,22 @@ iframe, embed, object{max-width:100%!important}
 <p>Aufgeschlüsselt sieht es anders aus: drei Renteneintritte, zwei ausgelaufene Befristungen, eine betriebsbedingte Kündigung und zwei Trennungen in der Probezeit, die vom Unternehmen ausgingen. Bleiben <strong>sechs Eigenkündigungen</strong> — eine beeinflussbare Quote von 7,5 Prozent.</p>
 <p>Das ist die eine Hälfte der Erkenntnis. Die andere: Von diesen sechs waren vier aus den oberen Leistungsgruppen, alle vier im dritten oder vierten Jahr. Die Gesamtquote sagt „unauffällig". Die aufgeschlüsselte Zahl sagt: Ihr Unternehmen verliert systematisch eingearbeitete Leistungsträger, sobald die erste Entwicklungsstufe erreicht ist.</p>
 <blockquote>Dieselben 14 Abgänge, zwei völlig verschiedene Schlussfolgerungen. Und nur eine davon führt zu einer Maßnahme, die wirkt.</blockquote>
+<div class="mr" id="mrq">
+<div class="mr__h"><b>Ihre Quote, beide Varianten</b><span>Voreingestellt ist das Beispiel oben. Setzen Sie Ihre eigenen Zahlen ein.</span></div>
+<div class="mr__b">
+<div class="mr__in">
+<label>Durchschnittlicher Personalbestand<input type="number" id="q-pb" min="1" step="1" value="80" inputmode="numeric"></label>
+<label>Abgänge im Jahr, alle<input type="number" id="q-ab" min="0" step="1" value="14" inputmode="numeric"></label>
+<label>davon nicht beeinflussbar<input type="number" id="q-nb" min="0" step="1" value="8" inputmode="numeric"></label>
+</div>
+<div class="mr__out">
+<div><b id="q-g">–</b>Gesamtquote</div>
+<div class="mr__hl"><b id="q-b">–</b>beeinflussbare Quote, nur Eigenkündigungen</div>
+</div>
+<p class="mr__note" id="q-n"></p>
+<p class="mr__note"><a class="textlink" id="q-l" href="/rechner/">Was diese Quote kostet →</a></p>
+</div>
+</div>
 
 <h2>Die drei Zusatzkennzahlen, die den Unterschied machen</h2>
 <p><strong>1. Abgangszeitpunkt im Lebenszyklus.</strong> Teilen Sie die Abgänge in Gruppen: 0–6 Monate, 6–24 Monate, 2–5 Jahre, über 5 Jahre. Häufungen in den ersten sechs Monaten deuten fast immer auf Onboarding und unklare Erwartungen hin. Häufungen im zweiten und dritten Jahr auf fehlende Perspektive oder die Führungskraft.</p>
@@ -630,6 +665,8 @@ iframe, embed, object{max-width:100%!important}
         <a href="/90-tage-programm/">90-Tage-Programm</a>
         <a href="/retainer/">Sparring-Retainer</a>
         <a href="/rechner/">Kostenrechner</a>
+        <a href="/rechner/leistungstraeger/">Leistungsträger-Rechner</a>
+        <a href="/fruehwarn-check/">Frühwarn-Check</a>
         <a href="/leitfaden/">Leitfaden</a>
       </div>
       <div class="foot__col">
@@ -672,6 +709,19 @@ iframe, embed, object{max-width:100%!important}
     },{threshold:.12,rootMargin:'0px 0px -50px 0px'});
     rv.forEach(function(el){io.observe(el);});
   } else { rv.forEach(function(el){el.classList.add('in');}); }
+})();
+</script>
+<script>
+(function(){function eur(n){return Math.round(n).toLocaleString('de-DE')+' \u20AC';}function pct(n){return n.toLocaleString('de-DE',{maximumFractionDigits:1})+' %';}function v(id){var x=parseFloat(String(document.getElementById(id).value).replace(',','.'));return isNaN(x)||x<0?0:x;}
+  if(!document.getElementById('mrq')) return;
+  function c(){var pb=v('q-pb'),ab=v('q-ab'),nb=Math.min(v('q-nb'),ab);
+    if(pb<=0){return;}
+    var g=ab/pb*100,b=(ab-nb)/pb*100,e=100/pb;
+    document.getElementById('q-g').textContent=pct(g);
+    document.getElementById('q-b').textContent=pct(b);
+    document.getElementById('q-n').textContent='Bei '+Math.round(pb).toLocaleString('de-DE')+' Mitarbeitenden verschiebt ein einziger Abgang Ihre Quote um '+e.toLocaleString('de-DE',{maximumFractionDigits:2})+' Prozentpunkte.';
+    document.getElementById('q-l').href='/rechner/?ma='+Math.round(pb)+'&fl='+Math.max(1,Math.round(b));}
+  ['q-pb','q-ab','q-nb'].forEach(function(i){document.getElementById(i).addEventListener('input',c);});c();
 })();
 </script>
 </body>

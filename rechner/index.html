@@ -577,6 +577,62 @@ iframe, embed, object{max-width:100%!important}
 {"@type":"Question","name":"Wie berechne ich die Kosten der Fluktuation?","acceptedAnswer":{"@type":"Answer","text":"Multiplizieren Sie die Zahl der Abgänge mit dem durchschnittlichen Jahresgehalt und den Kostensätzen für direkte, indirekte und versteckte Kosten. Der kostenlose Rechner auf dieser Seite erledigt das in 30 Sekunden."}}
 ]}
 </script>
+<style>
+/* Ergänzungen Rechner und Check (21.12.2026) */
+.calc__actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn-line{display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:14.5px;font-weight:400;color:var(--navy);
+  background:var(--white);border:1px solid rgba(13,26,46,.22);border-radius:999px;padding:10px 18px;cursor:pointer;
+  transition:border-color .2s,background .2s}
+.btn-line:hover,.btn-line:focus-visible{border-color:var(--blue);background:var(--off)}
+.slider__top{gap:14px}.slider__top label{flex:1 1 auto;min-width:0}.slider__top b{white-space:nowrap;flex:0 0 auto}
+.calc__note{font-size:13.5px;color:var(--muted);margin-top:12px;line-height:1.6}
+.weiter{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:22px}
+.weiter a{display:block;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:20px 22px;
+  transition:border-color .2s,transform .2s}
+.weiter a:hover,.weiter a:focus-visible{border-color:var(--blue);transform:translateY(-2px)}
+.weiter b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:21px;color:var(--navy);line-height:1.2;margin-bottom:6px}
+.weiter span{display:block;font-size:14.5px;color:var(--muted);line-height:1.6}
+.weiter i{display:block;font-style:normal;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:600;margin-bottom:8px}
+.bar--minus .bar__top b{color:var(--muted)}
+.calc__hint--muted{color:var(--muted);font-weight:400}
+.sig{margin:0 0 30px}
+.sig h3{font-size:22px;margin-bottom:6px}
+.sig > p{font-size:14.5px;color:var(--muted);margin-bottom:12px}
+.sig label{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:10px;
+  margin-bottom:8px;cursor:pointer;background:var(--white);transition:border-color .2s,background .2s}
+.sig label:hover{border-color:var(--blue)}
+.sig input{appearance:none;-webkit-appearance:none;flex:0 0 22px;width:22px;height:22px;border:2px solid rgba(13,26,46,.3);
+  border-radius:6px;margin-top:2px;display:grid;place-content:center;cursor:pointer;background:#fff}
+.sig input:checked{background:var(--navy);border-color:var(--navy)}
+.sig input:checked::after{content:"";width:10px;height:6px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.sig input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.sig label:has(input:checked){border-color:var(--navy);background:var(--off)}
+.sig label span b{display:block;color:var(--navy);font-weight:500;font-size:15.5px;line-height:1.45}
+.sig label span small{display:block;color:var(--muted);font-size:14px;line-height:1.55;margin-top:2px}
+.befund{background:var(--navy-d);border-radius:12px;padding:26px 30px;color:#fff;margin-top:10px}
+.befund__z{font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;color:var(--amber);line-height:1}
+.befund h3{color:#fff;font-size:26px;margin:10px 0 8px}
+.befund p{color:rgba(255,255,255,.72);font-size:15px;line-height:1.7}
+.befund ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0 4px}
+.befund li{background:rgba(255,255,255,.06);border-radius:8px;padding:10px 12px;font-size:13px;color:rgba(255,255,255,.6)}
+.befund li b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;color:#fff;line-height:1.1}
+@media(max-width:640px){.befund ul{grid-template-columns:repeat(2,minmax(0,1fr))}.befund{padding:22px}}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .nav,.foot,.dark__glow,.calc__actions,.weiter,.rv .btn,.no-print,.meth,.calc__note{display:none!important}
+  .sec{padding-top:12px!important;padding-bottom:0!important}
+  body{background:#fff}
+  .dark{background:#fff!important;color:var(--navy)!important}
+  .dark h1,.dark .hero__sub{color:var(--navy)!important}
+  .hero{padding:0 0 12px!important}
+  .rv{opacity:1!important;transform:none!important}
+  .calc__total,.befund{break-inside:avoid}
+  .slider{margin-bottom:12px!important}.calc__hint{display:none!important}.calc__body{padding:18px 24px!important}
+  .print-only{display:block!important}
+}
+.print-only{display:none;font-size:12px;color:var(--muted);margin-top:14px}
+</style>
+
 <script defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="UkRyqBFtR3zHZmfeXMXTgZvXDe5i5w6h"></script>
 </head>
 <body><header class="nav" id="nav">
@@ -615,7 +671,7 @@ iframe, embed, object{max-width:100%!important}
 <section class="sec sec--white" style="padding-top:56px;padding-bottom:0">
   <div class="wrap" style="max-width:880px">
     <div class="meth rv">
-      <p>Setzen Sie Ihre Zahlen ein, und der Rechner zeigt Quote, Rate und Kosten. Wenn Sie wissen wollen, wie die Formel zustande kommt, erklären wir das in <a href="/blog/fluktuationsquote-richtig-messen/">Fluktuationsquote berechnen</a>. Was eine Kündigung in Euro kostet, steht in <a href="/blog/fluktuationskosten-berechnen/">Fluktuationskosten berechnen</a>.</p>
+      <p>Setzen Sie Ihre Zahlen ein und der Rechner zeigt Quote, Rate und Kosten. Wenn Sie wissen wollen, wie die Formel zustande kommt, erklären wir das in <a href="/blog/fluktuationsquote-richtig-messen/">Fluktuationsquote berechnen</a>. Was eine Kündigung in Euro kostet, steht in <a href="/blog/fluktuationskosten-berechnen/">Fluktuationskosten berechnen</a>.</p>
         </div>
   </div>
 </section>
@@ -665,7 +721,18 @@ iframe, embed, object{max-width:100%!important}
           Bei einer Senkung um 30 Prozent — realistisch bei systematischem Vorgehen — sparen Sie
           <b style="color:var(--navy);font-weight:600" id="r-s">–</b> pro Jahr.
         </p>
+        <div class="calc__actions">
+          <button type="button" class="btn-line" id="a-pdf">Ergebnis als PDF speichern</button>
+          <button type="button" class="btn-line" id="a-link">Link zu diesem Ergebnis kopieren</button>
+        </div>
+        <p class="calc__note">Der Link enthält nur die drei Reglerstellungen. So können Sie die Rechnung mit Ihrer Geschäftsführung teilen.</p>
+        <p class="print-only">Berechnet mit dem Kostenrechner auf leadsimply.de/rechner/</p>
       </div>
+    </div>
+
+    <div class="weiter rv">
+      <a href="/rechner/leistungstraeger/"><i>Rechner · 1 Minute</i><b>Und wenn eine bestimmte Person geht?</b><span>Der Leistungsträger-Rechner zeigt, was der Abgang eines einzelnen Leistungsträgers kostet.</span></a>
+      <a href="/fruehwarn-check/"><i>Selbsttest · 1 Minute</i><b>Frühwarn-Check</b><span>12 Signale, an denen Sie erkennen, ob jemand innerlich schon gekündigt hat.</span></a>
     </div>
 
     <div class="meth rv" style="margin-top:56px">
@@ -738,6 +805,8 @@ iframe, embed, object{max-width:100%!important}
 (function(){
   var ma=document.getElementById('r-ma'), fl=document.getElementById('r-fl'), gh=document.getElementById('r-gh');
   if(!ma||!fl||!gh) return;
+  var q=new URLSearchParams(location.search);
+  [['ma',ma],['fl',fl],['gh',gh]].forEach(function(x){var v=q.get(x[0]);if(v!==null&&!isNaN(+v)){x[1].value=Math.min(+x[1].max,Math.max(+x[1].min,+v));}});
   function eur(n){return n.toLocaleString('de-DE')+' \u20AC';}
   function calc(){
     var m=+ma.value, f=+fl.value, g=+gh.value;
@@ -764,6 +833,13 @@ iframe, embed, object{max-width:100%!important}
   }
   [ma,fl,gh].forEach(function(el){el.addEventListener('input',calc);});
   calc();
+  var pb=document.getElementById('a-pdf'), lb=document.getElementById('a-link');
+  if(pb) pb.addEventListener('click',function(){window.print();});
+  if(lb) lb.addEventListener('click',function(){
+    var u=location.origin+location.pathname+'?ma='+ma.value+'&fl='+fl.value+'&gh='+gh.value;
+    function ok(){lb.textContent='Link kopiert';setTimeout(function(){lb.textContent='Link zu diesem Ergebnis kopieren';},2500);}
+    if(navigator.clipboard){navigator.clipboard.writeText(u).then(ok,function(){prompt('Link kopieren:',u);});}else{prompt('Link kopieren:',u);}
+  });
 })();
 </script><footer class="foot">
   <div class="wrap">
@@ -778,6 +854,8 @@ iframe, embed, object{max-width:100%!important}
         <a href="/90-tage-programm/">90-Tage-Programm</a>
         <a href="/retainer/">Sparring-Retainer</a>
         <a href="/rechner/">Kostenrechner</a>
+        <a href="/rechner/leistungstraeger/">Leistungsträger-Rechner</a>
+        <a href="/fruehwarn-check/">Frühwarn-Check</a>
         <a href="/leitfaden/">Leitfaden</a>
       </div>
       <div class="foot__col">

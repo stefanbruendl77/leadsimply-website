@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was kostet die Kündigung eines Leistungsträgers? Rechner</title>
+<meta name="description" content="Rechnen Sie aus, was der Abgang eines einzelnen Leistungsträgers kostet: Suche, Vakanz und Einarbeitung. Mit Ihren eigenen Zahlen, ohne Anmeldung.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Stefan Bründl">
+<link rel="canonical" href="https://leadsimply.de/rechner/leistungstraeger/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LeadSimply">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://leadsimply.de/rechner/leistungstraeger/">
+<meta property="og:title" content="Was kostet die Kündigung eines Leistungsträgers? Rechner">
+<meta property="og:description" content="Rechnen Sie aus, was der Abgang eines einzelnen Leistungsträgers kostet: Suche, Vakanz und Einarbeitung. Mit Ihren eigenen Zahlen, ohne Anmeldung.">
+<meta property="og:image" content="https://leadsimply.de/og-bild.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Stefan Bründl — LeadSimply">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Was kostet die Kündigung eines Leistungsträgers? Rechner">
+<meta name="twitter:description" content="Rechnen Sie aus, was der Abgang eines einzelnen Leistungsträgers kostet: Suche, Vakanz und Einarbeitung. Mit Ihren eigenen Zahlen, ohne Anmeldung.">
+<meta name="twitter:image" content="https://leadsimply.de/og-bild.jpg">
+<meta name="geo.region" content="DE-BW">
+<meta name="geo.placename" content="Weil der Stadt">
+<meta name="geo.position" content="48.7503;8.8706">
+<meta name="ICBM" content="48.7503, 8.8706">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#0d1a2e">
+
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --navy:#0D1A2E; --navy-d:#0d1a2e; --navy-m:#243a60;
+  --blue:#6096ba; --blue-l:#abcef1;
+  --amber:#E09B2D; --amber-d:#c8881f;
+  --pale:#e7ecef; --off:#f6f8fb; --white:#fff;
+  --text:#1a2035; --muted:#64708a; --line:rgba(13,26,46,.09);
+  --wrap:1120px; --pad:56px; --radius:14px;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Outfit',system-ui,sans-serif;
+  background:var(--off); color:var(--text);
+  line-height:1.7; font-weight:300;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden; width:100%;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad);width:100%}
+
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;line-height:1.12;letter-spacing:-.015em;color:var(--navy)}
+h1{font-size:clamp(38px,5.4vw,68px)}
+h2{font-size:clamp(30px,3.9vw,50px)}
+h3{font-size:clamp(19px,1.5vw,23px);line-height:1.3}
+p{font-size:17px;line-height:1.8}
+em{font-style:italic}
+
+.eyebrow{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--blue);margin-bottom:16px}
+.eyebrow--light{color:var(--blue-l)}
+.lead{font-size:19px;line-height:1.8;color:var(--muted);max-width:60ch}
+
+/* ─── BUTTONS ─── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  background:var(--amber);color:var(--navy-d);
+  padding:16px 30px;border-radius:9px;
+  font-weight:700;font-size:15px;font-family:'Outfit',sans-serif;
+  transition:background .2s,transform .2s,box-shadow .2s;
+  box-shadow:0 4px 20px rgba(224,155,45,.24);border:none;cursor:pointer}
+.btn:hover{background:var(--amber-d);transform:translateY(-2px);box-shadow:0 8px 28px rgba(224,155,45,.34)}
+.btn--ghost{background:transparent;color:var(--navy);border:1.5px solid var(--line);box-shadow:none}
+.btn--ghost:hover{background:var(--white);border-color:var(--blue);transform:translateY(-2px);box-shadow:0 4px 16px var(--line)}
+.btn--ghost-light{background:transparent;color:rgba(255,255,255,.85);border:1.5px solid rgba(171,206,241,.25);box-shadow:none}
+.btn--ghost-light:hover{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(171,206,241,.5)}
+.btn--sm{padding:10px 20px;font-size:13px;box-shadow:none}
+.textlink{color:var(--blue);font-weight:500;font-size:15px;border-bottom:1px solid transparent;transition:border-color .2s}
+.textlink:hover{border-bottom-color:var(--blue)}
+
+/* ─── NAV ─── */
+.nav{position:fixed;inset:0 0 auto 0;z-index:500;height:68px;
+  background:rgba(13,26,46,.94);backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(171,206,241,.1);transition:height .25s}
+.nav__in{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad);height:100%;
+  display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav__logo img{height:25px;width:auto}
+.nav__links{display:flex;align-items:center;gap:30px}
+.nav__links a{color:rgba(255,255,255,.62);font-size:14.5px;font-weight:400;transition:color .2s}
+.nav__links a:hover{color:#fff}
+.nav__toggle{display:none;background:none;border:none;cursor:pointer;padding:8px;flex-direction:column;gap:5px}
+.nav__toggle span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:transform .3s,opacity .2s}
+.nav.is-open .nav__toggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav.is-open .nav__toggle span:nth-child(2){opacity:0}
+.nav.is-open .nav__toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav__drawer{display:none}
+
+/* ─── HERO (dunkel) ─── */
+.dark{background:var(--navy-d);color:#fff;position:relative;overflow:hidden}
+.dark h1,.dark h2,.dark h3{color:#fff}
+.dark::before{content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(171,206,241,.022) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(171,206,241,.022) 1px,transparent 1px);
+  background-size:64px 64px}
+.dark__glow{position:absolute;top:-15%;right:-8%;width:640px;height:640px;border-radius:50%;
+  background:radial-gradient(circle,rgba(96,150,186,.13) 0%,transparent 62%);pointer-events:none}
+.dark > *{position:relative;z-index:1}
+
+.hero{padding:150px 0 96px}
+.hero__grid{display:grid;grid-template-columns:1fr 400px;gap:72px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:9px;
+  background:rgba(224,155,45,.1);border:1px solid rgba(224,155,45,.28);
+  color:var(--amber);font-size:11px;font-weight:700;padding:6px 15px;border-radius:100px;
+  letter-spacing:.12em;text-transform:uppercase;margin-bottom:26px}
+.pill::before{content:'';width:5px;height:5px;background:var(--amber);border-radius:50%}
+.hero h1 em{color:var(--blue-l)}
+.hero__sub{font-size:clamp(17px,1.75vw,21px);color:rgba(255,255,255,.62);
+  line-height:1.72;max-width:30ch;margin:22px 0 36px;font-weight:300}
+.hero__actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.hero__note{font-size:13.5px;color:rgba(255,255,255,.4);margin-top:20px}
+
+/* Foto */
+.photo-frame{position:relative;width:100%;max-width:400px;margin-left:auto}
+.photo-frame img{width:100%;border-radius:18px;
+  box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 1px rgba(171,206,241,.08)}
+.photo-frame::before{content:'';position:absolute;inset:0;border:1px solid rgba(171,206,241,.2);
+  border-radius:20px;pointer-events:none;z-index:2}
+.badge-num{position:absolute;bottom:38px;left:-26px;z-index:3;
+  background:rgba(10,20,40,.96);border:1px solid rgba(224,155,45,.45);
+  border-radius:12px;padding:13px 19px;backdrop-filter:blur(16px);
+  box-shadow:0 10px 32px rgba(0,0,0,.45)}
+.badge-num b{display:block;font-family:'Cormorant Garamond',serif;font-size:27px;
+  font-weight:700;color:var(--amber);line-height:1}
+.badge-num span{display:block;font-size:11px;color:rgba(255,255,255,.5);margin-top:4px;line-height:1.4}
+.badge-ww{position:absolute;top:26px;right:-18px;z-index:3;
+  background:rgba(255,255,255,.95);border-radius:11px;padding:9px 15px;
+  box-shadow:0 6px 24px rgba(13,26,46,.28)}
+.badge-ww img{height:52px;width:auto}
+
+/* ─── PROOF-LEISTE ─── */
+.proof{background:var(--navy);padding:22px 0;border-top:1px solid rgba(171,206,241,.07)}
+.proof__in{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad);
+  display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.proof__label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:rgba(255,255,255,.34);font-weight:600;margin-right:6px}
+.proof__chip{background:rgba(255,255,255,.06);border:1px solid rgba(171,206,241,.13);
+  border-radius:100px;padding:7px 16px;font-size:13px;color:rgba(255,255,255,.72);
+  display:flex;align-items:center;gap:8px}
+.proof__chip img{height:20px;width:auto}
+
+/* ─── SEKTIONEN ─── */
+.sec{padding:112px 0}
+.sec--tight{padding:84px 0}
+.sec--white{background:var(--white)}
+.sec--off{background:var(--off)}
+.sec__head{max-width:64ch;margin-bottom:56px}
+.sec__head--center{margin-left:auto;margin-right:auto;text-align:center}
+.sec__head p{margin-top:16px}
+
+/* Karten-Raster */
+.grid{display:grid;gap:22px}
+.grid--2{grid-template-columns:repeat(2,1fr)}
+.grid--3{grid-template-columns:repeat(3,1fr)}
+.grid--4{grid-template-columns:repeat(4,1fr)}
+
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 34px rgba(13,26,46,.09);border-color:rgba(96,150,186,.3)}
+.card h3{margin-bottom:10px}
+.card p{font-size:15.5px;color:var(--muted);line-height:1.75}
+.card__icon{width:44px;height:44px;border-radius:11px;background:rgba(96,150,186,.1);
+  display:flex;align-items:center;justify-content:center;font-size:21px;margin-bottom:18px}
+.card--dark{background:rgba(255,255,255,.045);border-color:rgba(171,206,241,.12)}
+.card--dark h3{color:#fff}
+.card--dark p{color:rgba(255,255,255,.58)}
+.card--dark:hover{border-color:rgba(171,206,241,.3);box-shadow:0 12px 34px rgba(0,0,0,.3)}
+
+/* Nummerierte Schritte */
+.steps{display:flex;flex-direction:column}
+.step{display:grid;grid-template-columns:60px 1fr;gap:26px;padding:32px 0;
+  border-bottom:1px solid var(--line);align-items:start}
+.step:last-child{border-bottom:none}
+.step__n{width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:700}
+.step h3{margin-bottom:8px}
+.step p{font-size:16px;color:var(--muted)}
+.step__meta{display:inline-block;margin-top:11px;background:rgba(224,155,45,.1);
+  border:1px solid rgba(224,155,45,.22);color:#a86f14;
+  font-size:11px;font-weight:700;padding:4px 11px;border-radius:100px;
+  letter-spacing:.09em;text-transform:uppercase}
+
+/* Zahlen */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;
+  padding-top:40px;margin-top:44px;border-top:1px solid rgba(171,206,241,.14)}
+.stat b{display:block;font-family:'Cormorant Garamond',serif;font-size:34px;
+  font-weight:700;color:#fff;line-height:1}
+.stat span{display:block;font-size:12.5px;color:rgba(255,255,255,.42);margin-top:6px;line-height:1.45}
+.stats--light{border-top-color:var(--line)}
+.stats--light b{color:var(--navy)}
+.stats--light span{color:var(--muted)}
+
+/* Testimonials */
+.quote{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px;display:flex;flex-direction:column;height:100%}
+.quote__text{font-size:16px;line-height:1.82;color:var(--muted);font-style:italic;flex:1;margin-bottom:22px}
+.quote__who{display:flex;align-items:center;gap:13px}
+.quote__who img{width:46px;height:46px;border-radius:50%;object-fit:cover;
+  border:2px solid var(--pale);flex-shrink:0}
+.quote__who b{display:block;font-size:14.5px;font-weight:600;color:var(--navy)}
+.quote__who span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+
+/* Über-Block */
+.about{display:grid;grid-template-columns:340px 1fr;gap:64px;align-items:start}
+.about__photo{position:relative}
+.about__photo img{width:100%;border-radius:var(--radius);
+  box-shadow:0 18px 44px rgba(27,45,79,.15)}
+.about__ww{position:absolute;bottom:-16px;right:-14px;background:var(--white);
+  border-radius:11px;padding:9px 14px;box-shadow:0 8px 26px rgba(27,45,79,.16)}
+.about__ww img{height:46px;width:auto}
+.about__facts{list-style:none;margin-top:26px;border-top:1px solid var(--line)}
+.about__facts li{display:flex;gap:14px;align-items:baseline;
+  padding:13px 0;border-bottom:1px solid var(--line);font-size:15.5px;color:var(--muted)}
+.about__facts b{font-family:'Cormorant Garamond',serif;font-size:21px;
+  color:var(--navy);min-width:96px;flex-shrink:0}
+
+/* Leistungs-Karten */
+.offer{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:32px;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.offer:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(27,45,79,.1);border-color:rgba(96,150,186,.35)}
+.offer--featured{border-color:var(--amber);box-shadow:0 10px 34px rgba(224,155,45,.14)}
+.offer__tag{display:inline-block;align-self:flex-start;font-size:10.5px;font-weight:700;
+  letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.offer--featured .offer__tag{color:var(--amber-d)}
+.offer h3{margin-bottom:10px}
+.offer__desc{font-size:15.5px;color:var(--muted);line-height:1.75;margin-bottom:20px;flex:1}
+.offer__for{font-size:13.5px;color:var(--navy);background:var(--off);
+  border-radius:9px;padding:12px 15px;margin-bottom:20px;line-height:1.6}
+.offer__for b{font-weight:600}
+
+/* CTA-Band */
+.cta{padding:104px 0;text-align:center}
+.cta h2{margin-bottom:16px}
+.cta p{color:rgba(255,255,255,.58);max-width:52ch;margin:0 auto 34px}
+.cta__points{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.cta__points span{font-size:13.5px;color:rgba(255,255,255,.5);
+  display:flex;align-items:center;gap:7px}
+.cta__points span::before{content:'✓';color:var(--amber);font-weight:700}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--white)}
+.faq__item{border-bottom:1px solid var(--line)}
+.faq__item:last-child{border-bottom:none}
+.faq__q{width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:20px;
+  padding:24px 28px;font-family:'Outfit',sans-serif;font-size:17px;font-weight:600;
+  color:var(--navy);line-height:1.45;transition:background .2s}
+.faq__q:hover{background:var(--off)}
+.faq__q::after{content:'+';font-size:22px;font-weight:300;color:var(--blue);
+  flex-shrink:0;transition:transform .3s}
+.faq__item.is-open .faq__q::after{transform:rotate(45deg)}
+.faq__item.is-open .faq__q{background:var(--off)}
+.faq__a{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.4,0,.2,1);background:var(--off)}
+.faq__item.is-open .faq__a{max-height:620px}
+.faq__a p{font-size:16px;line-height:1.82;color:var(--muted);padding:0 28px 22px}
+.faq__a p + p{padding-top:0}
+
+/* Hinweis-Box */
+.note{display:flex;gap:16px;align-items:flex-start;
+  background:rgba(224,155,45,.07);border:1px solid rgba(224,155,45,.24);
+  border-radius:var(--radius);padding:24px 26px}
+.note__icon{font-size:22px;flex-shrink:0;line-height:1.3}
+.note b{display:block;font-weight:600;color:var(--navy);margin-bottom:5px;font-size:16px}
+.note p{font-size:15.5px;color:var(--muted);line-height:1.75}
+
+/* Fließtext (Blog / Recht) */
+.prose{max-width:70ch}
+.prose h2{font-size:clamp(25px,2.6vw,34px);margin:52px 0 16px}
+.prose h3{font-size:21px;margin:34px 0 10px}
+.prose p{margin-bottom:18px;color:var(--muted)}
+.prose ul,.prose ol{margin:0 0 20px 22px;color:var(--muted)}
+.prose li{margin-bottom:9px;font-size:17px;line-height:1.75}
+.prose strong{color:var(--navy);font-weight:600}
+.prose a{color:var(--blue);border-bottom:1px solid rgba(96,150,186,.35)}
+.prose blockquote{border-left:3px solid var(--amber);padding:6px 0 6px 22px;
+  margin:28px 0;font-style:italic;color:var(--navy);font-size:19px;line-height:1.7}
+
+/* Blog-Karten */
+.post{display:flex;flex-direction:column;background:var(--white);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s}
+.post:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(27,45,79,.1)}
+.post__cover{height:150px;background:var(--navy);display:flex;align-items:center;
+  justify-content:center;position:relative;overflow:hidden}
+.post__cover::after{content:'';position:absolute;inset:0;
+  background-image:linear-gradient(rgba(171,206,241,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(171,206,241,.05) 1px,transparent 1px);
+  background-size:30px 30px}
+.post__cover b{font-family:'Cormorant Garamond',serif;font-size:40px;
+  color:var(--amber);position:relative;z-index:1}
+.post__body{padding:26px;display:flex;flex-direction:column;flex:1}
+.post__meta{font-size:12px;color:var(--blue);font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;margin-bottom:11px}
+.post__body h3{margin-bottom:10px;font-size:21px}
+.post__body p{font-size:15px;color:var(--muted);line-height:1.72;flex:1;margin-bottom:18px}
+.post__more{font-size:14px;font-weight:600;color:var(--blue)}
+
+/* Footer */
+.foot{background:var(--navy-d);padding:56px 0 30px;color:rgba(255,255,255,.5)}
+.foot__top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;
+  padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.08)}
+.foot__brand img{height:24px;width:auto;opacity:.85;margin-bottom:16px}
+.foot__brand p{font-size:14.5px;line-height:1.75;color:rgba(255,255,255,.42);max-width:34ch}
+.foot__col b{display:block;color:#fff;font-size:13px;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;margin-bottom:15px}
+.foot__col a{display:block;font-size:14.5px;color:rgba(255,255,255,.48);
+  padding:5px 0;transition:color .2s}
+.foot__col a:hover{color:#fff}
+.foot__bottom{display:flex;justify-content:space-between;align-items:center;
+  gap:18px;padding-top:24px;flex-wrap:wrap;font-size:12.5px;color:rgba(255,255,255,.3)}
+
+/* Reveal-Animation */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}}
+
+/* ══════════ RESPONSIVE ══════════ */
+@media(max-width:1040px){
+  :root{--pad:34px}
+  .hero__grid{grid-template-columns:1fr 330px;gap:44px}
+  .about{grid-template-columns:280px 1fr;gap:44px}
+}
+@media(max-width:860px){
+  :root{--pad:26px}
+  .nav__links{display:none}
+  .nav__toggle{display:flex}
+  .nav__drawer{display:block;position:fixed;top:68px;left:0;right:0;
+    background:rgba(13,26,46,.99);backdrop-filter:blur(18px);
+    border-bottom:1px solid rgba(171,206,241,.12);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;z-index:499}
+  .nav.is-open .nav__drawer{max-height:340px}
+  .nav__drawer a{display:block;padding:15px var(--pad);font-size:16px;
+    color:rgba(255,255,255,.75);border-bottom:1px solid rgba(255,255,255,.06)}
+  .nav__drawer .btn{margin:16px var(--pad) 22px;width:calc(100% - var(--pad)*2)}
+
+  .hero{padding:112px 0 68px}
+  .hero__grid{display:flex;flex-direction:column;gap:38px}
+  .hero__sub{max-width:100%}
+  .hero__actions{flex-direction:column;align-items:stretch;width:100%}
+  .hero__actions .btn{width:100%}
+  .hero__actions .textlink{text-align:center;padding:4px 0}
+  .photo-frame{max-width:280px;margin:0 auto}
+  .badge-num{left:-10px;bottom:22px;padding:11px 15px}
+  .badge-num b{font-size:22px}
+  .badge-ww{right:-10px;top:16px;padding:7px 11px}
+  .badge-ww img{height:38px}
+
+  .stats{grid-template-columns:1fr 1fr;gap:22px;padding-top:32px;margin-top:34px}
+  .stat b{font-size:29px}
+
+  .sec{padding:72px 0}
+  .sec--tight{padding:56px 0}
+  .sec__head{margin-bottom:38px}
+  .grid--2,.grid--3,.grid--4{grid-template-columns:1fr}
+  .about{display:flex;flex-direction:column;gap:34px}
+  .about__photo{max-width:320px}
+  .step{grid-template-columns:44px 1fr;gap:18px;padding:26px 0}
+  .step__n{width:38px;height:38px;font-size:18px}
+  .cta{padding:72px 0}
+  .cta__points{flex-direction:column;align-items:center;gap:9px}
+  .faq__q{padding:20px 20px;font-size:16px}
+  .faq__a p{padding:0 20px 18px;font-size:15.5px}
+  .foot__top{grid-template-columns:1fr;gap:32px}
+  .foot__bottom{flex-direction:column;text-align:center;gap:10px}
+  .proof__label{display:none}
+}
+@media(max-width:420px){
+  :root{--pad:22px}
+  h1{font-size:clamp(30px,8.6vw,40px)}
+  .card,.offer,.quote{padding:24px}
+  .photo-frame{max-width:240px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://leadsimply.de/"}, {"@type": "ListItem", "position": 2, "name": "Kostenrechner", "item": "https://leadsimply.de/rechner/"}, {"@type": "ListItem", "position": 3, "name": "Leistungsträger-Rechner", "item": "https://leadsimply.de/rechner/leistungstraeger/"}]}</script>
+<style>
+/* Globale Absicherung gegen überlaufende Rasterinhalte */
+.grid > *, .hero__grid > *, .about > *, .call-grid > *, .lg > *{min-width:0}
+iframe, embed, object{max-width:100%!important}
+@media(max-width:960px){
+  [style*="grid-template-columns:1fr 360px"],
+  [style*="grid-template-columns:1fr 340px"],
+  [style*="grid-template-columns:1fr 300px"],
+  [style*="grid-template-columns:1fr 260px"]{grid-template-columns:1fr!important;gap:28px!important}
+}
+</style>
+<link rel="preload" href="/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;
+  font-display:swap;src:url('/fonts/cormorant.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;
+  font-display:swap;src:url('/fonts/cormorant-italic.woff2') format('woff2')}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:100 900;
+  font-display:swap;src:url('/fonts/outfit.woff2') format('woff2')}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://leadsimply.de/#organisation",
+      "name": "LeadSimply",
+      "legalName": "Vario Büroservice GmbH",
+      "url": "https://leadsimply.de/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://leadsimply.de/bilder/logo.png"
+      },
+      "image": "https://leadsimply.de/og-bild.jpg",
+      "description": "Beratung für Geschäftsführer mittelständischer Unternehmen mit 10 bis 500 Mitarbeitenden zur messbaren Senkung der Fluktuation und zur Bindung von Leistungsträgern.",
+      "email": "info@leadsimply.de",
+      "founder": { "@id": "https://leadsimply.de/#stefan" },
+      "employee": { "@id": "https://leadsimply.de/#stefan" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Neckarstrasse 2",
+        "postalCode": "71263",
+        "addressLocality": "Weil der Stadt",
+        "addressRegion": "Baden-Württemberg",
+        "addressCountry": "DE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.7503,
+        "longitude": 8.8706
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Deutschland"
+      },
+      "priceRange": "€€€",
+      "knowsLanguage": "de-DE",
+      "sameAs": [
+        "https://www.linkedin.com/in/stefan-bruendl/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://leadsimply.de/#stefan",
+      "name": "Stefan Bründl",
+      "givenName": "Stefan",
+      "familyName": "Bründl",
+      "url": "https://leadsimply.de/ueber-stefan/",
+      "image": "https://leadsimply.de/bilder/stefan-about.jpg",
+      "jobTitle": "Berater für Mitarbeiterbindung und Fluktuation",
+      "description": "Berater mit über 20 Jahren eigener Führungsverantwortung, 1.300+ Mitarbeitenden in Verantwortung und 135 Mio. € Umsatzverantwortung. Kennt den Arbeitsmarkt aus drei Rollen: als Führungskraft, als Personaldienstleister und als Einstellender.",
+      "worksFor": { "@id": "https://leadsimply.de/#organisation" },
+      "knowsAbout": [
+        "Fluktuation",
+        "Mitarbeiterbindung",
+        "Führung im Mittelstand",
+        "Leistungsträger halten",
+        "Abwerbung",
+        "Onboarding"
+      ],
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "Universität Stuttgart" },
+        { "@type": "CollegeOrUniversity", "name": "Universität Hohenheim" },
+        { "@type": "CollegeOrUniversity", "name": "London Business School" },
+        { "@type": "CollegeOrUniversity", "name": "TIAS School for Business and Society, Tilburg" },
+        { "@type": "CollegeOrUniversity", "name": "INSEAD Paris" }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/stefan-bruendl/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://leadsimply.de/#website",
+      "url": "https://leadsimply.de/",
+      "name": "LeadSimply",
+      "inLanguage": "de-DE",
+      "publisher": { "@id": "https://leadsimply.de/#organisation" }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://leadsimply.de/rechner/leistungstraeger/#app",
+  "name": "Leistungsträger-Rechner",
+  "url": "https://leadsimply.de/rechner/leistungstraeger/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "de-DE",
+  "description": "Kostenloser Rechner: Was kostet der Abgang eines einzelnen Leistungsträgers? Suche, Vakanz, Anlaufzeit des Nachfolgers, abzüglich eingespartem Gehalt.",
+  "publisher": {
+    "@id": "https://leadsimply.de/#organisation"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  }
+}
+</script>
+<style>
+.calc{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.calc__head{background:var(--navy);padding:26px 32px}
+.calc__head h2{color:#fff;margin:0;font-size:23px}
+.calc__head h3{color:#fff;margin:0;font-size:23px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.meth{max-width:70ch;margin:0 auto}
+.meth h2{font-size:clamp(24px,2.7vw,34px);margin:52px 0 16px}
+.meth h2:first-child{margin-top:0}
+.meth p{margin-bottom:14px}
+.meth .tblwrap{overflow-x:auto;margin:22px 0;-webkit-overflow-scrolling:touch}
+.meth table{border-collapse:collapse;width:100%;min-width:420px;font-size:15.5px}
+.meth th,.meth td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line)}
+.meth th{font-weight:600;color:var(--navy);font-size:13px;letter-spacing:.04em;
+  text-transform:uppercase;background:var(--off)}
+.meth td:last-child,.meth th:last-child{text-align:right;white-space:nowrap}
+.meth tr:last-child td{border-bottom:none;font-weight:600;color:var(--navy);
+  border-top:2px solid var(--navy)}
+.meth dl{margin:18px 0}
+.meth dt{font-weight:600;color:var(--navy);margin-top:18px;font-size:16px}
+.meth dt:first-of-type{margin-top:0}
+.meth dd{color:var(--muted);margin-top:4px;font-size:15.5px;line-height:1.75}
+/* Schmale Displays: die Satz-Spalte weicht, damit die Betraege sichtbar bleiben.
+   Die Prozentsaetze stehen ohnehin im Fliesstext darueber. */
+@media(max-width:560px){
+  .meth table{min-width:0}
+  .meth th:nth-child(2),.meth td:nth-child(2){display:none}
+  .meth th,.meth td{padding:11px 8px;font-size:15px}
+}
+.calc__head p{color:rgba(255,255,255,.5);font-size:14px;margin-top:5px}
+.calc__body{padding:32px}
+.slider{margin-bottom:26px}
+.slider__top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:11px}
+.slider__top label{font-size:14.5px;color:var(--muted);font-weight:400}
+.slider__top b{font-family:'Cormorant Garamond',serif;font-size:23px;color:var(--navy)}
+.slider input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;
+  border-radius:3px;background:var(--pale);outline:none;cursor:pointer}
+.slider input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;
+  width:22px;height:22px;border-radius:50%;background:var(--navy);cursor:pointer;
+  border:3px solid #fff;box-shadow:0 2px 8px rgba(27,45,79,.3)}
+.slider input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;
+  background:var(--navy);cursor:pointer;border:3px solid #fff;box-shadow:0 2px 8px rgba(27,45,79,.3)}
+.calc__hint{font-size:13px;color:var(--blue);font-weight:600;margin-top:6px}
+.bar{margin-bottom:16px}
+.bar__top{display:flex;justify-content:space-between;align-items:baseline;
+  font-size:14.5px;margin-bottom:7px;gap:12px}
+.bar__top span{color:var(--muted)}
+.bar__top b{font-family:'Cormorant Garamond',serif;font-size:19px;color:var(--navy);white-space:nowrap}
+.bar__track{height:8px;background:var(--pale);border-radius:4px;overflow:hidden}
+.bar__fill{height:100%;border-radius:4px;transition:width .45s cubic-bezier(.4,0,.2,1)}
+.calc__total{background:var(--navy-d);border-radius:11px;padding:26px 30px;margin-top:28px;
+  display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.calc__total span{font-size:14.5px;color:rgba(255,255,255,.55)}
+.calc__total b{font-family:'Cormorant Garamond',serif;font-size:38px;color:var(--amber);line-height:1}
+@media(max-width:860px){.calc__body{padding:24px 20px}.calc__head{padding:22px 20px}
+ .calc__total{flex-direction:column;align-items:flex-start;gap:8px;padding:22px}
+ .calc__total b{font-size:31px}}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie berechne ich die Kosten, wenn ein Leistungsträger kündigt?", "acceptedAnswer": {"@type": "Answer", "text": "Addieren Sie die Kosten der Suche, den Ausfall während der Vakanz und die Anlaufzeit des Nachfolgers. Ziehen Sie das Gehalt ab, das Sie während der Vakanz nicht zahlen. Der Rechner oben macht das mit Ihren eigenen Werten."}}, {"@type": "Question", "name": "Warum ist das Ergebnis oft höher als ein Jahresgehalt?", "acceptedAnswer": {"@type": "Answer", "text": "Weil ein Leistungsträger mehr einbringt, als er kostet. Fehlt er mehrere Monate und braucht der Nachfolger ein halbes Jahr bis zur vollen Leistung, fehlt dieser Mehrwert über lange Zeit."}}, {"@type": "Question", "name": "Was setze ich als Wertbeitrag ein, wenn die Rolle keinen Umsatz macht?", "acceptedAnswer": {"@type": "Answer", "text": "Schätzen Sie, was ohne die Person liegen bleibt, zugekauft oder von teureren Kollegen übernommen werden muss. Wenn Sie unsicher sind, rechnen Sie zwei Varianten, etwa mit dem Zwei- und dem Dreifachen des Gehalts, und vergleichen Sie beide."}}]}
+</script>
+<style>
+/* Ergänzungen Rechner und Check (21.12.2026) */
+.calc__actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn-line{display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:14.5px;font-weight:400;color:var(--navy);
+  background:var(--white);border:1px solid rgba(13,26,46,.22);border-radius:999px;padding:10px 18px;cursor:pointer;
+  transition:border-color .2s,background .2s}
+.btn-line:hover,.btn-line:focus-visible{border-color:var(--blue);background:var(--off)}
+.slider__top{gap:14px}.slider__top label{flex:1 1 auto;min-width:0}.slider__top b{white-space:nowrap;flex:0 0 auto}
+.calc__note{font-size:13.5px;color:var(--muted);margin-top:12px;line-height:1.6}
+.weiter{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:22px}
+.weiter a{display:block;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:20px 22px;
+  transition:border-color .2s,transform .2s}
+.weiter a:hover,.weiter a:focus-visible{border-color:var(--blue);transform:translateY(-2px)}
+.weiter b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:21px;color:var(--navy);line-height:1.2;margin-bottom:6px}
+.weiter span{display:block;font-size:14.5px;color:var(--muted);line-height:1.6}
+.weiter i{display:block;font-style:normal;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:600;margin-bottom:8px}
+.bar--minus .bar__top b{color:var(--muted)}
+.calc__hint--muted{color:var(--muted);font-weight:400}
+.sig{margin:0 0 30px}
+.sig h3{font-size:22px;margin-bottom:6px}
+.sig > p{font-size:14.5px;color:var(--muted);margin-bottom:12px}
+.sig label{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:10px;
+  margin-bottom:8px;cursor:pointer;background:var(--white);transition:border-color .2s,background .2s}
+.sig label:hover{border-color:var(--blue)}
+.sig input{appearance:none;-webkit-appearance:none;flex:0 0 22px;width:22px;height:22px;border:2px solid rgba(13,26,46,.3);
+  border-radius:6px;margin-top:2px;display:grid;place-content:center;cursor:pointer;background:#fff}
+.sig input:checked{background:var(--navy);border-color:var(--navy)}
+.sig input:checked::after{content:"";width:10px;height:6px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.sig input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.sig label:has(input:checked){border-color:var(--navy);background:var(--off)}
+.sig label span b{display:block;color:var(--navy);font-weight:500;font-size:15.5px;line-height:1.45}
+.sig label span small{display:block;color:var(--muted);font-size:14px;line-height:1.55;margin-top:2px}
+.befund{background:var(--navy-d);border-radius:12px;padding:26px 30px;color:#fff;margin-top:10px}
+.befund__z{font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;color:var(--amber);line-height:1}
+.befund h3{color:#fff;font-size:26px;margin:10px 0 8px}
+.befund p{color:rgba(255,255,255,.72);font-size:15px;line-height:1.7}
+.befund ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0 4px}
+.befund li{background:rgba(255,255,255,.06);border-radius:8px;padding:10px 12px;font-size:13px;color:rgba(255,255,255,.6)}
+.befund li b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;color:#fff;line-height:1.1}
+@media(max-width:640px){.befund ul{grid-template-columns:repeat(2,minmax(0,1fr))}.befund{padding:22px}}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .nav,.foot,.dark__glow,.calc__actions,.weiter,.rv .btn,.no-print,.meth,.calc__note{display:none!important}
+  .sec{padding-top:12px!important;padding-bottom:0!important}
+  body{background:#fff}
+  .dark{background:#fff!important;color:var(--navy)!important}
+  .dark h1,.dark .hero__sub{color:var(--navy)!important}
+  .hero{padding:0 0 12px!important}
+  .rv{opacity:1!important;transform:none!important}
+  .calc__total,.befund{break-inside:avoid}
+  .slider{margin-bottom:12px!important}.calc__hint{display:none!important}.calc__body{padding:18px 24px!important}
+  .print-only{display:block!important}
+}
+.print-only{display:none;font-size:12px;color:var(--muted);margin-top:14px}
+</style>
+
+<script defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="UkRyqBFtR3zHZmfeXMXTgZvXDe5i5w6h"></script>
+</head>
+<body><header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="nav__logo" href="/" aria-label="LeadSimply Startseite"><img src="/bilder/logo.png" alt="LeadSimply" width="140" height="25"></a>
+    <nav class="nav__links" aria-label="Hauptnavigation">
+      <a href="/abwerber-perspektive/">Die andere Seite</a>
+      <a href="/leistungen/">Leistungen</a>
+      <a href="/ueber-stefan/">Über Stefan</a>
+      <a href="/rechner/" style="color:#fff">Kostenrechner</a>
+      <a href="/blog/">Blog</a>
+      <a href="/analyse-call/" class="btn btn--sm">Analyse-Call buchen</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav__drawer" id="navDrawer">
+    <a href="/abwerber-perspektive/">Die andere Seite</a>
+      <a href="/leistungen/">Leistungen</a>
+    <a href="/ueber-stefan/">Über Stefan</a>
+    <a href="/leitfaden/">Leitfaden</a>
+    <a href="/blog/">Blog</a>
+    <a href="/analyse-call/" class="btn">Analyse-Call buchen</a>
+  </div>
+</header><main>
+<section class="dark hero" style="padding-top:140px;padding-bottom:64px">
+  <span class="dark__glow"></span>
+  <div class="wrap">
+    <span class="pill">Leistungsträger-Rechner</span>
+    <h1 style="max-width:19ch">Was kostet es, wenn <em>diese</em> Person geht?</h1>
+    <p class="hero__sub" style="max-width:58ch">Der <a href="/rechner/" style="color:var(--blue-l);text-decoration:underline">Kostenrechner</a> zeigt, was Fluktuation das ganze Unternehmen kostet. Dieser Rechner beantwortet die kleinere, oft wichtigere Frage: Was kostet der Abgang einer einzelnen Person, auf die Sie sich verlassen?</p>
+  </div>
+</section>
+
+<section class="sec sec--white" style="padding-top:56px;padding-bottom:0">
+  <div class="wrap" style="max-width:880px">
+    <div class="meth rv">
+      <p>Denken Sie an eine konkrete Person in Ihrem Unternehmen. Stellen Sie ihr Gehalt ein, schätzen Sie, was an ihrer Arbeit hängt. Tragen Sie dann ein, wie lange eine Nachbesetzung bei Ihnen dauert. Grobe Werte genügen. Der Rechner läuft vollständig in Ihrem Browser, nichts wird gespeichert oder übertragen.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--white" style="padding-top:44px">
+  <div class="wrap" style="max-width:880px">
+    <div class="calc rv">
+      <div class="calc__head">
+        <h2>Die Person und ihre Rolle</h2>
+        <p>Die Voreinstellungen sind ein Beispiel, keine Durchschnittswerte</p>
+      </div>
+      <div class="calc__body">
+        <div class="slider">
+          <div class="slider__top"><label for="l-gh">Jahresgehalt brutto</label><b id="w-gh">65.000 €</b></div>
+          <input type="range" id="l-gh" min="30000" max="200000" step="1000" value="65000">
+        </div>
+        <div class="slider">
+          <div class="slider__top"><label for="l-wb">Wertbeitrag pro Jahr</label><b id="w-wb">200.000 €</b></div>
+          <input type="range" id="l-wb" min="0" max="1000000" step="10000" value="200000">
+          <p class="calc__hint calc__hint--muted">Im Vertrieb der Deckungsbeitrag der eigenen Kunden. In anderen Rollen Ihre Schätzung, was ohne diese Person liegen bleibt oder zugekauft werden muss.</p>
+        </div>
+        <div class="slider">
+          <div class="slider__top"><label for="l-vk">Monate bis zur Nachbesetzung</label><b id="w-vk">4</b></div>
+          <input type="range" id="l-vk" min="1" max="12" step="1" value="4">
+        </div>
+        <div class="slider">
+          <div class="slider__top"><label for="l-tf">Anteil, den das Team in dieser Zeit auffängt</label><b id="w-tf">30 %</b></div>
+          <input type="range" id="l-tf" min="0" max="80" step="10" value="30">
+        </div>
+        <div class="slider">
+          <div class="slider__top"><label for="l-an">Monate, bis der Nachfolger voll leistet</label><b id="w-an">6</b></div>
+          <input type="range" id="l-an" min="1" max="18" step="1" value="6">
+        </div>
+        <div class="slider" style="margin-bottom:32px">
+          <div class="slider__top"><label for="l-su">Kosten der Suche in % vom Jahresgehalt</label><b id="w-su">25 %</b></div>
+          <input type="range" id="l-su" min="0" max="40" step="1" value="25">
+          <p class="calc__hint calc__hint--muted">Personalberatung oder Anzeigen, dazu der eigene Aufwand für Sichtung und Gespräche.</p>
+        </div>
+
+        <div style="border-top:1px solid var(--line);padding-top:26px">
+          <div class="bar">
+            <div class="bar__top"><span>Suche und Auswahl</span><b id="e-su">–</b></div>
+            <div class="bar__track"><div class="bar__fill" id="f-su" style="background:var(--navy)"></div></div>
+          </div>
+          <div class="bar">
+            <div class="bar__top"><span>Ausfall, solange die Stelle leer ist</span><b id="e-vk">–</b></div>
+            <div class="bar__track"><div class="bar__fill" id="f-vk" style="background:var(--blue)"></div></div>
+          </div>
+          <div class="bar">
+            <div class="bar__top"><span>Anlaufzeit des Nachfolgers</span><b id="e-an">–</b></div>
+            <div class="bar__track"><div class="bar__fill" id="f-an" style="background:var(--navy-m)"></div></div>
+          </div>
+          <div class="bar bar--minus">
+            <div class="bar__top"><span>abzüglich eingespartes Gehalt während der Vakanz</span><b id="e-ge">–</b></div>
+          </div>
+        </div>
+
+        <div class="calc__total">
+          <span>Kosten dieses einen Abgangs</span>
+          <b id="e-t">–</b>
+        </div>
+        <p style="font-size:14.5px;color:var(--muted);margin-top:18px;line-height:1.7">
+          Das sind <b style="color:var(--navy);font-weight:600" id="e-x">–</b> Jahresgehälter dieser Person. Zum Vergleich: Mit demselben Betrag könnten Sie ihr Gehalt <b style="color:var(--navy);font-weight:600" id="e-j">–</b> lang um 10 % erhöhen.
+        </p>
+        <div class="calc__actions">
+          <button type="button" class="btn-line" id="a-pdf">Ergebnis als PDF speichern</button>
+          <button type="button" class="btn-line" id="a-link">Link zu diesem Ergebnis kopieren</button>
+        </div>
+        <p class="calc__note">Der Link enthält nur die Reglerstellungen, keine Namen. So können Sie die Rechnung mit Ihrer Geschäftsführung teilen.</p>
+        <p class="print-only">Berechnet mit dem Leistungsträger-Rechner auf leadsimply.de/rechner/leistungstraeger/</p>
+      </div>
+    </div>
+
+    <div class="meth rv" style="margin-top:56px">
+
+      <h2>So wird gerechnet</h2>
+      <p>Alle Werte kommen von Ihnen. Der Rechner verbindet sie offen mit vier Zeilen:</p>
+      <p style="background:var(--off);border-left:3px solid var(--amber);padding:16px 20px;font-weight:500;color:var(--navy)">
+        Suche = Jahresgehalt × Suchkosten in %<br>
+        Ausfall = Wertbeitrag ÷ 12 × Vakanzmonate × (1 − Anteil, den das Team auffängt)<br>
+        Anlauf = Wertbeitrag ÷ 12 × Anlaufmonate × 50 %<br>
+        Ergebnis = Suche + Ausfall + Anlauf − eingespartes Gehalt
+      </p>
+      <p>Die 50 % in der Anlaufzeit sind eine Vereinfachung: Der Nachfolger steigert sich von null auf volle Leistung, im Schnitt bringt er also die Hälfte. Das eingesparte Gehalt ziehe ich ab, weil es ehrlich ist. Wer es weglässt, macht die Zahl größer, aber nicht richtiger.</p>
+
+      <h2>Was in der Zahl noch fehlt</h2>
+      <dl>
+        <dt>Kunden, die mitgehen</dt>
+        <dd>Bei Leistungsträgern mit eigenem Kundenstamm ist das oft der größte Posten. Er lässt sich nicht pauschal schätzen und ist deshalb nicht enthalten.</dd>
+        <dt>Folgekündigungen</dt>
+        <dd>Wenn eine geschätzte Person geht, fragen sich andere, warum. Wie hoch Ihre Fluktuation insgesamt ist und was sie kostet, zeigt der <a href="/rechner/">Kostenrechner für das ganze Unternehmen</a>.</dd>
+        <dt>Abfindung, Freistellung und Überstunden</dt>
+        <dd>Fallen nur in manchen Fällen an. Wenn Sie damit rechnen, schlagen Sie den Betrag auf das Ergebnis auf.</dd>
+      </dl>
+
+      <h2>Was Sie mit dem Ergebnis anfangen</h2>
+      <p>Die Zahl ist ein Maßstab für das, was Bindung kosten darf. Ein Gespräch über Entwicklung, eine neue Aufgabe, eine Gehaltsanpassung oder mehr Gestaltungsraum wirken plötzlich günstig, wenn daneben eine sechsstellige Summe steht.</p>
+      <p>Ob eine Person gerade innerlich abschließt, zeigt sich meist Monate vor der Kündigung. Woran Sie das erkennen, prüfen Sie im <a href="/fruehwarn-check/">Frühwarn-Check</a>. Warum gerade die Besten zuerst gehen, steht in <a href="/blog/warum-leistungstraeger-kuendigen/">Warum Leistungsträger kündigen</a>.</p>
+    </div>
+
+    <div class="weiter rv">
+      <a href="/fruehwarn-check/"><i>Selbsttest · 1 Minute</i><b>Frühwarn-Check</b><span>12 Signale prüfen: Hat diese Person schon innerlich gekündigt?</span></a>
+      <a href="/rechner/"><i>Rechner · 30 Sekunden</i><b>Kostenrechner</b><span>Was Fluktuation das ganze Unternehmen pro Jahr kostet.</span></a>
+      <a href="/fluktuation-diagnose/"><i>Leistung</i><b>Fluktuation-Diagnose</b><span>Wer ist eine Schlüsselfunktion und bei wem würde ein Abgang wirklich wehtun?</span></a>
+    </div>
+
+    <div class="meth rv" style="margin-top:56px">
+      <h2>Häufige Fragen</h2>
+      <dl>
+        <dt>Wie berechne ich die Kosten, wenn ein Leistungsträger kündigt?</dt>
+        <dd>Addieren Sie die Kosten der Suche, den Ausfall während der Vakanz und die Anlaufzeit des Nachfolgers. Ziehen Sie das Gehalt ab, das Sie während der Vakanz nicht zahlen. Der Rechner oben macht das mit Ihren eigenen Werten.</dd>
+        <dt>Warum ist das Ergebnis oft höher als ein Jahresgehalt?</dt>
+        <dd>Weil ein Leistungsträger mehr einbringt, als er kostet. Fehlt er mehrere Monate und braucht der Nachfolger ein halbes Jahr bis zur vollen Leistung, fehlt dieser Mehrwert über lange Zeit.</dd>
+        <dt>Was setze ich als Wertbeitrag ein, wenn die Rolle keinen Umsatz macht?</dt>
+        <dd>Schätzen Sie, was ohne die Person liegen bleibt, zugekauft oder von teureren Kollegen übernommen werden muss. Wenn Sie unsicher sind, rechnen Sie zwei Varianten, etwa mit dem Zwei- und dem Dreifachen des Gehalts, und vergleichen Sie beide.</dd>
+      </dl>
+    </div>
+
+    <div class="rv" style="text-align:center;margin-top:40px">
+      <a href="/analyse-call/" class="btn">Ergebnis im Analyse-Call besprechen</a>
+      <p style="font-size:14px;color:var(--muted);margin-top:14px">45 Minuten · kostenlos · mit konkretem nächsten Schritt</p>
+    </div>
+  </div>
+</section>
+</main><script>
+(function(){
+  var ids=['gh','wb','vk','tf','an','su'], el={};
+  ids.forEach(function(k){el[k]=document.getElementById('l-'+k);});
+  if(!el.gh) return;
+  var q=new URLSearchParams(location.search);
+  ids.forEach(function(k){var v=q.get(k);if(v!==null&&!isNaN(+v)){var x=Math.min(+el[k].max,Math.max(+el[k].min,+v));el[k].value=x;}});
+  function eur(n){return Math.round(n).toLocaleString('de-DE')+' \u20AC';}
+  function set(id,t){document.getElementById(id).textContent=t;}
+  function calc(){
+    var g=+el.gh.value,w=+el.wb.value,vk=+el.vk.value,tf=+el.tf.value/100,an=+el.an.value,su=+el.su.value/100;
+    set('w-gh',eur(g));set('w-wb',eur(w));set('w-vk',vk+(vk===1?' Monat':' Monate'));set('w-tf',Math.round(tf*100)+' %');
+    set('w-an',an+(an===1?' Monat':' Monate'));set('w-su',Math.round(su*100)+' %');
+    var s=g*su, a=w/12*vk*(1-tf), n=w/12*an*0.5, e=g/12*vk, t=Math.max(0,s+a+n-e);
+    set('e-su',eur(s));set('e-vk',eur(a));set('e-an',eur(n));set('e-ge','− '+eur(e));set('e-t',eur(t));
+    set('e-x',(t/g).toLocaleString('de-DE',{maximumFractionDigits:1,minimumFractionDigits:1}));
+    var j=t/(g*0.1);
+    set('e-j',j<1?'weniger als ein Jahr':(j<1.5?'ein Jahr':Math.round(j)+' Jahre'));
+    var mx=Math.max(s,a,n,1);
+    document.getElementById('f-su').style.width=(s/mx*100)+'%';
+    document.getElementById('f-vk').style.width=(a/mx*100)+'%';
+    document.getElementById('f-an').style.width=(n/mx*100)+'%';
+    ids.forEach(function(k){var x=el[k],p=(x.value-x.min)/(x.max-x.min)*100;
+      x.style.background='linear-gradient(to right,#6096ba 0%,#6096ba '+p+'%,#e7ecef '+p+'%,#e7ecef 100%)';});
+  }
+  ids.forEach(function(k){el[k].addEventListener('input',calc);});
+  calc();
+  document.getElementById('a-pdf').addEventListener('click',function(){window.print();});
+  var lb=document.getElementById('a-link');
+  lb.addEventListener('click',function(){
+    var p=new URLSearchParams();ids.forEach(function(k){p.set(k,el[k].value);});
+    var u=location.origin+location.pathname+'?'+p.toString();
+    function ok(){lb.textContent='Link kopiert';setTimeout(function(){lb.textContent='Link zu diesem Ergebnis kopieren';},2500);}
+    if(navigator.clipboard){navigator.clipboard.writeText(u).then(ok,function(){prompt('Link kopieren:',u);});}else{prompt('Link kopieren:',u);}
+  });
+})();
+</script><footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <img src="/bilder/logo.png" alt="LeadSimply" width="130" height="24" loading="lazy">
+        <p>Stefan Bründl hilft Geschäftsführern mittelständischer Unternehmen, ihre Leistungsträger zu halten — bevor die Kündigung auf dem Tisch liegt.</p>
+      </div>
+      <div class="foot__col">
+        <b>Leistungen</b>
+        <a href="/fluktuation-diagnose/">Fluktuation-Diagnose</a>
+        <a href="/90-tage-programm/">90-Tage-Programm</a>
+        <a href="/retainer/">Sparring-Retainer</a>
+        <a href="/rechner/">Kostenrechner</a>
+        <a href="/rechner/leistungstraeger/">Leistungsträger-Rechner</a>
+        <a href="/fruehwarn-check/">Frühwarn-Check</a>
+        <a href="/leitfaden/">Leitfaden</a>
+      </div>
+      <div class="foot__col">
+        <b>Kontakt &amp; Recht</b>
+        <a href="/analyse-call/">Analyse-Call buchen</a>
+        <a href="https://www.linkedin.com/in/stefan-bruendl/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="/presse/">Presse</a>
+        <a href="/impressum/">Impressum</a>
+        <a href="/datenschutz/">Datenschutz</a>
+        <a href="/datenloeschung/">Datenlöschung</a>
+      </div>
+    </div>
+    <div class="foot__bottom">
+      <span>© 2026 LeadSimply · Vario Büroservice GmbH · Neckarstrasse 2, 71263 Weil der Stadt</span>
+      <span>Beratung deutschlandweit — remote und vor Ort</span>
+    </div>
+  </div>
+</footer><script>
+(function(){
+  var nav=document.getElementById('nav'),tg=document.getElementById('navToggle');
+  if(tg){tg.addEventListener('click',function(){
+    var o=nav.classList.toggle('is-open');
+    tg.setAttribute('aria-expanded',o?'true':'false');
+    tg.setAttribute('aria-label',o?'Menü schließen':'Menü öffnen');
+  });}
+  document.querySelectorAll('.nav__drawer a').forEach(function(a){
+    a.addEventListener('click',function(){nav.classList.remove('is-open');});
+  });
+  document.querySelectorAll('.faq__q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var it=q.parentElement, open=it.classList.contains('is-open');
+      it.parentElement.querySelectorAll('.faq__item').forEach(function(x){x.classList.remove('is-open');});
+      if(!open) it.classList.add('is-open');
+    });
+  });
+  var rv=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window && rv.length){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{threshold:.12,rootMargin:'0px 0px -50px 0px'});
+    rv.forEach(function(el){io.observe(el);});
+  } else { rv.forEach(function(el){el.classList.add('in');}); }
+})();
+</script>
+</body>
+</html>

@@ -485,6 +485,25 @@ iframe, embed, object{max-width:100%!important}
 }
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://leadsimply.de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://leadsimply.de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Fluktuationskosten berechnen", "item": "https://leadsimply.de/blog/fluktuationskosten-berechnen/"}]}</script>
+<style>
+.mr{background:#fff;border:1px solid var(--line);border-radius:14px;margin:34px 0;overflow:hidden}
+.mr__h{background:var(--navy-d,#0d1a2e);padding:18px 24px}
+.mr__h b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;color:#fff;line-height:1.2}
+.mr__h span{font-size:13.5px;color:rgba(255,255,255,.55)}
+.mr__b{padding:22px 24px}
+.mr__in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mr__in label{display:block;font-size:13.5px;color:var(--muted);line-height:1.4}
+.mr__in input{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;color:var(--navy);padding:9px 12px;border:1px solid rgba(13,26,46,.2);border-radius:8px;background:#fff}
+.mr__in input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.mr__out{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.mr__out div{background:var(--off);border-radius:10px;padding:14px 16px;font-size:13.5px;color:var(--muted);line-height:1.45}
+.mr__out b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;color:var(--navy);line-height:1.1;margin-bottom:2px}
+.mr__out .mr__hl{background:var(--navy-d,#0d1a2e);color:rgba(255,255,255,.65)}
+.mr__out .mr__hl b{color:var(--amber)}
+.mr__note{font-size:13.5px;color:var(--muted);margin:14px 0 0;line-height:1.6}
+@media(max-width:640px){.mr__in{grid-template-columns:1fr}.mr__out{grid-template-columns:1fr}}
+</style>
+
 <script defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="UkRyqBFtR3zHZmfeXMXTgZvXDe5i5w6h"></script>
 </head>
 <body><header class="nav" id="nav">
@@ -577,6 +596,22 @@ iframe, embed, object{max-width:100%!important}
 11 × 52.000 € × 1,25 (Mittelwert aller drei Blöcke) = <strong>715.000 € jährlich</strong></blockquote>
 <p>Das ist keine theoretische Zahl. Es ist der Betrag, den dieses Unternehmen jedes Jahr aufwendet, um seinen Personalbestand zu halten — ohne dabei zu wachsen.</p>
 <p><a class="textlink" href="/rechner/">Für Ihre Zahlen durchrechnen →</a></p>
+<div class="mr" id="mrk">
+<div class="mr__h"><b>Was Sie sehen und was es kostet</b><span>Voreingestellt ist das Beispiel oben, zwei der Abgänge in Führung oder Spezialistenrollen.</span></div>
+<div class="mr__b">
+<div class="mr__in">
+<label>Abgänge pro Jahr<input type="number" id="k-ab" min="0" step="1" value="11" inputmode="numeric"></label>
+<label>Durchschnittliches Jahresgehalt in €<input type="number" id="k-gh" min="0" step="1000" value="52000" inputmode="numeric"></label>
+<label>davon Führung und Spezialisten<input type="number" id="k-fs" min="0" step="1" value="2" inputmode="numeric"></label>
+</div>
+<div class="mr__out">
+<div><b id="k-s">–</b>was in Rechnungen auftaucht</div>
+<div class="mr__hl"><b id="k-t">–</b>was es tatsächlich kostet</div>
+</div>
+<p class="mr__note" id="k-n"></p>
+<p class="mr__note">Gerechnet mit den Sätzen aus diesem Beitrag: sichtbar 17,5 % eines Jahresgehalts (Mitte von 15 bis 20 %), tatsächlich 125 % je Fachkraft und 175 % je Führungskraft oder Spezialist (Mitte von 150 bis 200 %). Erfahrungswerte aus meiner Praxis, keine Studienwerte.</p>
+</div>
+</div>
 
 <h2>Warum Führungspositionen aus der Reihe fallen</h2>
 <p>Bei Führungskräften und Spezialisten greifen die Faustformeln nicht mehr. Die Vakanzzeiten sind länger, die Einarbeitung dauert doppelt so lang, und der Wissensverlust wiegt schwerer. Realistisch liegen die Gesamtkosten hier bei 150 bis 200 Prozent eines Jahresgehalts.</p>
@@ -639,6 +674,8 @@ iframe, embed, object{max-width:100%!important}
         <a href="/90-tage-programm/">90-Tage-Programm</a>
         <a href="/retainer/">Sparring-Retainer</a>
         <a href="/rechner/">Kostenrechner</a>
+        <a href="/rechner/leistungstraeger/">Leistungsträger-Rechner</a>
+        <a href="/fruehwarn-check/">Frühwarn-Check</a>
         <a href="/leitfaden/">Leitfaden</a>
       </div>
       <div class="foot__col">
@@ -681,6 +718,17 @@ iframe, embed, object{max-width:100%!important}
     },{threshold:.12,rootMargin:'0px 0px -50px 0px'});
     rv.forEach(function(el){io.observe(el);});
   } else { rv.forEach(function(el){el.classList.add('in');}); }
+})();
+</script>
+<script>
+(function(){function eur(n){return Math.round(n).toLocaleString('de-DE')+' \u20AC';}function pct(n){return n.toLocaleString('de-DE',{maximumFractionDigits:1})+' %';}function v(id){var x=parseFloat(String(document.getElementById(id).value).replace(',','.'));return isNaN(x)||x<0?0:x;}
+  if(!document.getElementById('mrk')) return;
+  function c(){var ab=v('k-ab'),g=v('k-gh'),fs=Math.min(v('k-fs'),ab);
+    var s=ab*g*0.175,t=(ab-fs)*g*1.25+fs*g*1.75;
+    document.getElementById('k-s').textContent=eur(s);
+    document.getElementById('k-t').textContent=eur(t);
+    document.getElementById('k-n').textContent=s>0?'Der größte Teil der Kosten taucht in keiner Rechnung auf: '+eur(t-s)+' im Jahr, rund das '+(t/s).toLocaleString('de-DE',{maximumFractionDigits:0})+'-Fache dessen, was Sie sehen.':'';}
+  ['k-ab','k-gh','k-fs'].forEach(function(i){document.getElementById(i).addEventListener('input',c);});c();
 })();
 </script>
 </body>
